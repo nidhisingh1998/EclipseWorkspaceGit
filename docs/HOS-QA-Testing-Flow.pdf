@@ -1,0 +1,197 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 2369 >>
+stream
+BT
+/F3 10 Tf
+48 760 Td
+13.5 TL
+(HOS QA TESTING FLOW) Tj
+T*
+(Mobile App + Portal / Website | June 2026) Tj
+T*
+( ) Tj
+T*
+(QUICK REFERENCE FLOW) Tj
+T*
+(Dev Build -> Invalid Login + Forgot Password -> Valid Login + Onboarding +) Tj
+T*
+(Dashboard -> Side Menu + Portal \(parallel\) -> Log Report events ->) Tj
+T*
+(DD/MF + intermediate logs \(bg/fg 1 hr\) -> ODND & PC pop-ups + Portal ->) Tj
+T*
+(Bottom nav + log edits + Portal -> Dark theme + other ELD ->) Tj
+T*
+(Portal CSV -> FMCSA -> validate sequence ID, odometer, vehicle miles) Tj
+T*
+( ) Tj
+T*
+(PHASE 1 - BUILD INSTALL AND NEGATIVE LOGIN) Tj
+T*
+(1.1 Install build from Development) Tj
+T*
+(1.2 Invalid credentials + different login scenarios) Tj
+T*
+(1.3 Verify Forgot Password page) Tj
+T*
+( ) Tj
+T*
+(PHASE 2 - VALID LOGIN, ONBOARDING, DASHBOARD, SIDE MENU) Tj
+T*
+(2.1 Login with valid credentials) Tj
+T*
+(2.2 Validate all onboarding pages) Tj
+T*
+(2.3 Dashboard: syncing, truck/trailer, co-driver, all sections) Tj
+T*
+(2.4 Side menu UI and functionality \(see list\)) Tj
+T*
+(2.5 IN PARALLEL: App actions reflected on portal) Tj
+T*
+( ) Tj
+T*
+(Side menu \(UI + functionality unless noted\):) Tj
+T*
+(DVIR, Loadsheet, Fuel Purchase, Log Report, Exception,) Tj
+T*
+(Unidentified Trip: Only UI for manual and functionality will check on Car Testing.) Tj
+T*
+(Signature, User Manual, Video Tutorial,) Tj
+T*
+(Explore More Tech, Send Analysis Data, ELD Debug Report, Fault Code,) Tj
+T*
+(Settings, About, Login, Exit) Tj
+T*
+( ) Tj
+T*
+(PHASE 3 - EVENT-RELATED LOGS) Tj
+T*
+(3.1 Check all event-related logs under Log Report) Tj
+T*
+( ) Tj
+T*
+(PHASE 4 - GENERATED LOGS AND INTERMEDIATE LOGS) Tj
+T*
+(Path A - After Driving -> DD/MF:) Tj
+T*
+(4.1 After Driving, generate DD/MF log) Tj
+T*
+(4.2 After MF logged -> background 1 hour -> intermediate log in Log Report) Tj
+T*
+(4.3 After MF logged -> foreground 1 hour -> intermediate log in Log Report) Tj
+T*
+( ) Tj
+T*
+(Path B - After Driving -> DD logged -> DD cleared:) Tj
+T*
+(4.4 Generate DD logged and DD cleared) Tj
+T*
+(4.5 After DD cleared -> background 1 hour -> intermediate log) Tj
+T*
+(4.6 After DD cleared -> foreground 1 hour -> intermediate log) Tj
+T*
+( ) Tj
+T*
+(PHASE 5 - ODND AND PC POP-UPS + PORTAL SYNC) Tj
+T*
+(ODND \(3\): Manual switch to ODND | Continue Driving | Auto switch to ODND) Tj
+T*
+(PC \(3\): Manual switch out | Continue Personal Use | Auto switch to Driving) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 1331 >>
+stream
+BT
+/F3 10 Tf
+48 760 Td
+13.5 TL
+(Verify all logs sync correctly with portal throughout Phase 5.) Tj
+T*
+( ) Tj
+T*
+(PHASE 6 - BOTTOM NAVIGATION + LOG EDITS + PORTAL) Tj
+T*
+(6.1 Self-Inspection, Certification, Roadside Inspection - UI and functionality) Tj
+T*
+(6.2 IN PARALLEL: Verify app actions on portal) Tj
+T*
+(6.3 Self-Inspection edits: split log, edit duty status, annotation) Tj
+T*
+(6.4 Confirm logs match portal and sync is correct) Tj
+T*
+( ) Tj
+T*
+(PHASE 7 - DARK THEME AND SECOND ELD DEVICE) Tj
+T*
+(7.1 Switch to dark theme) Tj
+T*
+(7.2 Repeat core flows with different ELD device) Tj
+T*
+( ) Tj
+T*
+(PHASE 8 - FMCSA CSV VALIDATION) Tj
+T*
+(8.1 Generate CSV report from portal) Tj
+T*
+(8.2 Upload report to FMCSA) Tj
+T*
+(8.3 Compare logs: sequence ID, odometer, vehicle miles) Tj
+T*
+( ) Tj
+T*
+(PORTAL SYNC CHECKPOINTS \(PARALLEL\)) Tj
+T*
+(- Phase 2: Side menu and dashboard actions) Tj
+T*
+(- Phase 5: ODND / PC pop-up logs) Tj
+T*
+(- Phase 6: Bottom navigation and Self-Inspection edits) Tj
+T*
+( ) Tj
+T*
+(GLOSSARY) Tj
+T*
+(HOS - Hours of Service | ELD - Electronic Logging Device) Tj
+T*
+(DD - Duty status \(Driving-related\) | MF - Manual/form-related log) Tj
+T*
+(ODND - On Duty Not Driving | PC - Personal Conveyance) Tj
+T*
+(DVIR - Driver Vehicle Inspection Report) Tj
+T*
+(FMCSA - Federal Motor Carrier Safety Administration) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000000 00000 n 
+0000000049 00000 n 
+0000000112 00000 n 
+0000000182 00000 n 
+0000002603 00000 n 
+0000002729 00000 n 
+0000004112 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+4238
+%%EOF

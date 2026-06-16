@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="2" total="14" passed="11" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-07T00:45:09 IST" name="Loan Department" finished-at="2026-06-07T00:45:09 IST" duration-ms="109">
+    <groups>
+      <group name="smoke">
+        <method signature="Day1.Demo(java.lang.String,java.lang.String)[pri:0, instance:Framework.TestNG.Day1@1165b38]" name="Demo" class="Framework.TestNG.Day1"/>
+        <method signature="Day2.PersonalLoan(java.lang.String)[pri:0, instance:Framework.TestNG.Day2@1573f9fc]" name="PersonalLoan" class="Framework.TestNG.Day2"/>
+        <method signature="Day3.MobileLoginCarLoan()[pri:0, instance:Framework.TestNG.Day3@58a9760d]" name="MobileLoginCarLoan" class="Framework.TestNG.Day3"/>
+        <method signature="Day4.MobileLoginHomeLoan()[pri:0, instance:Framework.TestNG.Day4@7ee8290b]" name="MobileLoginHomeLoan" class="Framework.TestNG.Day4"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2026-06-07T00:45:09 IST" name="Car Loan" finished-at="2026-06-07T00:45:09 IST" duration-ms="109">
+      <class name="Framework.TestNG.Day3">
+        <test-method is-config="true" signature="BeforeClass()[pri:0, instance:Framework.TestNG.Day3@58a9760d]" started-at="2026-06-07T00:45:09 IST" name="BeforeClass" finished-at="2026-06-07T00:45:09 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BeforeClass -->
+        <test-method is-config="true" signature="BeforeMethod()[pri:0, instance:Framework.TestNG.Day3@58a9760d]" started-at="2026-06-07T00:45:09 IST" name="BeforeMethod" finished-at="2026-06-07T00:45:09 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BeforeMethod -->
+        <test-method signature="WebLoginCarLoan(java.lang.String)[pri:0, instance:Framework.TestNG.Day3@58a9760d]" started-at="2026-06-07T00:45:09 IST" name="WebLoginCarLoan" finished-at="2026-06-07T00:45:09 IST" duration-ms="10" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[CarLoan.com]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- WebLoginCarLoan -->
+        <test-method is-config="true" signature="AfterMethod()[pri:0, instance:Framework.TestNG.Day3@58a9760d]" started-at="2026-06-07T00:45:09 IST" name="AfterMethod" finished-at="2026-06-07T00:45:09 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfterMethod -->
+        <test-method signature="MobileLoginCarLoan()[pri:0, instance:Framework.TestNG.Day3@58a9760d]" started-at="2026-06-07T00:45:09 IST" name="MobileLoginCarLoan" finished-at="2026-06-07T00:45:09 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- MobileLoginCarLoan -->
+        <test-method is-config="true" signature="BeforeMethod()[pri:0, instance:Framework.TestNG.Day3@58a9760d]" started-at="2026-06-07T00:45:09 IST" name="BeforeMethod" finished-at="2026-06-07T00:45:09 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BeforeMethod -->
+        <test-method is-config="true" signature="AfterMethod()[pri:0, instance:Framework.TestNG.Day3@58a9760d]" started-at="2026-06-07T00:45:09 IST" name="AfterMethod" finished-at="2026-06-07T00:45:09 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfterMethod -->
+        <test-method is-config="true" signature="BeforeMethod()[pri:0, instance:Framework.TestNG.Day3@58a9760d]" started-at="2026-06-07T00:45:09 IST" name="BeforeMethod" finished-at="2026-06-07T00:45:09 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BeforeMethod -->
+        <test-method signature="MobileSignoutCarLoan(java.lang.String,java.lang.String)[pri:0, instance:Framework.TestNG.Day3@58a9760d]" started-at="2026-06-07T00:45:09 IST" name="MobileSignoutCarLoan" data-provider="getData" finished-at="2026-06-07T00:45:09 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firstSetUsername]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[firstPassword]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- MobileSignoutCarLoan -->
+        <test-method is-config="true" signature="AfterMethod()[pri:0, instance:Framework.TestNG.Day3@58a9760d]" started-at="2026-06-07T00:45:09 IST" name="AfterMethod" finished-at="2026-06-07T00:45:09 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfterMethod -->
+        <test-method is-config="true" signature="BeforeMethod()[pri:0, instance:Framework.TestNG.Day3@58a9760d]" started-at="2026-06-07T00:45:09 IST" name="BeforeMethod" finished-at="2026-06-07T00:45:09 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BeforeMethod -->
+        <test-method signature="MobileSignoutCarLoan(java.lang.String,java.lang.String)[pri:0, instance:Framework.TestNG.Day3@58a9760d]" started-at="2026-06-07T00:45:09 IST" name="MobileSignoutCarLoan" data-provider="getData" finished-at="2026-06-07T00:45:09 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[SecondSetUsername]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[SecondPassword]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- MobileSignoutCarLoan -->
+        <test-method is-config="true" signature="AfterMethod()[pri:0, instance:Framework.TestNG.Day3@58a9760d]" started-at="2026-06-07T00:45:09 IST" name="AfterMethod" finished-at="2026-06-07T00:45:09 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfterMethod -->
+        <test-method is-config="true" signature="BeforeMethod()[pri:0, instance:Framework.TestNG.Day3@58a9760d]" started-at="2026-06-07T00:45:09 IST" name="BeforeMethod" finished-at="2026-06-07T00:45:09 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BeforeMethod -->
+        <test-method signature="MobileSignoutCarLoan(java.lang.String,java.lang.String)[pri:0, instance:Framework.TestNG.Day3@58a9760d]" started-at="2026-06-07T00:45:09 IST" name="MobileSignoutCarLoan" data-provider="getData" finished-at="2026-06-07T00:45:09 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[ThirdSetUsername]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[ThirdPassword]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- MobileSignoutCarLoan -->
+        <test-method is-config="true" signature="AfterMethod()[pri:0, instance:Framework.TestNG.Day3@58a9760d]" started-at="2026-06-07T00:45:09 IST" name="AfterMethod" finished-at="2026-06-07T00:45:09 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfterMethod -->
+        <test-method is-config="true" signature="BeforeMethod()[pri:0, instance:Framework.TestNG.Day3@58a9760d]" started-at="2026-06-07T00:45:09 IST" name="BeforeMethod" finished-at="2026-06-07T00:45:09 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BeforeMethod -->
+        <test-method signature="APILoginCarLoan()[pri:0, instance:Framework.TestNG.Day3@58a9760d]" started-at="2026-06-07T00:45:09 IST" name="APILoginCarLoan" finished-at="2026-06-07T00:45:09 IST" depends-on-methods="Framework.TestNG.Day3.WebLoginCarLoan" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- APILoginCarLoan -->
+        <test-method is-config="true" signature="AfterMethod()[pri:0, instance:Framework.TestNG.Day3@58a9760d]" started-at="2026-06-07T00:45:09 IST" name="AfterMethod" finished-at="2026-06-07T00:45:09 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfterMethod -->
+        <test-method is-config="true" signature="AfterClass()[pri:0, instance:Framework.TestNG.Day3@58a9760d]" started-at="2026-06-07T00:45:09 IST" name="AfterClass" finished-at="2026-06-07T00:45:09 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfterClass -->
+      </class> <!-- Framework.TestNG.Day3 -->
+    </test> <!-- Car Loan -->
+    <test started-at="2026-06-07T00:45:09 IST" name="PersonalLoan" finished-at="2026-06-07T00:45:09 IST" duration-ms="97">
+      <class name="Framework.TestNG.App">
+        <test-method signature="defaultClass()[pri:0, instance:Framework.TestNG.App@6150c3ec]" started-at="2026-06-07T00:45:09 IST" name="defaultClass" finished-at="2026-06-07T00:45:09 IST" duration-ms="15" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at org.testng.Assert.assertTrue(Assert.java:67)
+at Framework.TestNG.App.defaultClass(App.java:14)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- defaultClass -->
+      </class> <!-- Framework.TestNG.App -->
+      <class name="Framework.TestNG.Day2">
+        <test-method is-config="true" signature="Prerequiste()[pri:0, instance:Framework.TestNG.Day2@1573f9fc]" started-at="2026-06-07T00:45:09 IST" name="Prerequiste" finished-at="2026-06-07T00:45:09 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Prerequiste -->
+        <test-method signature="PersonalLoan(java.lang.String)[pri:0, instance:Framework.TestNG.Day2@1573f9fc]" started-at="2026-06-07T00:45:09 IST" name="PersonalLoan" finished-at="2026-06-07T00:45:09 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[personalLoan.com]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- PersonalLoan -->
+      </class> <!-- Framework.TestNG.Day2 -->
+      <class name="Framework.TestNG.Day1">
+        <test-method signature="Demo(java.lang.String,java.lang.String)[pri:0, instance:Framework.TestNG.Day1@1165b38]" started-at="2026-06-07T00:45:09 IST" name="Demo" finished-at="2026-06-07T00:45:09 IST" duration-ms="11" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[personalLoan.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[personalLoan.com]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Demo -->
+        <test-method is-config="true" signature="lastExecution()[pri:0, instance:Framework.TestNG.Day1@1165b38]" started-at="2026-06-07T00:45:09 IST" name="lastExecution" finished-at="2026-06-07T00:45:09 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lastExecution -->
+      </class> <!-- Framework.TestNG.Day1 -->
+    </test> <!-- PersonalLoan -->
+    <test started-at="2026-06-07T00:45:09 IST" name="Home Loan" finished-at="2026-06-07T00:45:09 IST" duration-ms="76">
+      <class name="Framework.TestNG.Day4">
+        <test-method signature="LoginAPIHomeLoan()[pri:0, instance:Framework.TestNG.Day4@7ee8290b]" started-at="2026-06-07T00:45:09 IST" name="LoginAPIHomeLoan" finished-at="2026-06-07T00:45:09 IST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginAPIHomeLoan -->
+        <test-method signature="MobileLoginHomeLoan()[pri:0, instance:Framework.TestNG.Day4@7ee8290b]" started-at="2026-06-07T00:45:09 IST" name="MobileLoginHomeLoan" finished-at="2026-06-07T00:45:09 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- MobileLoginHomeLoan -->
+        <test-method signature="WebLoginHomeLoan(java.lang.String)[pri:0, instance:Framework.TestNG.Day4@7ee8290b]" started-at="2026-06-07T00:45:09 IST" name="WebLoginHomeLoan" finished-at="2026-06-07T00:45:09 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[HomeLoan.com]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- WebLoginHomeLoan -->
+      </class> <!-- Framework.TestNG.Day4 -->
+      <class name="Framework.TestNG.Day3">
+        <test-method is-config="true" signature="BeforeSuite()[pri:0, instance:Framework.TestNG.Day3@58a9760d]" started-at="2026-06-07T00:45:09 IST" name="BeforeSuite" finished-at="2026-06-07T00:45:09 IST" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BeforeSuite -->
+      </class> <!-- Framework.TestNG.Day3 -->
+      <class name="Framework.TestNG.Day1">
+        <test-method is-config="true" signature="AfterSuite()[pri:0, instance:Framework.TestNG.Day1@1165b38]" started-at="2026-06-07T00:45:09 IST" name="AfterSuite" finished-at="2026-06-07T00:45:09 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfterSuite -->
+      </class> <!-- Framework.TestNG.Day1 -->
+    </test> <!-- Home Loan -->
+  </suite> <!-- Loan Department -->
+</testng-results>

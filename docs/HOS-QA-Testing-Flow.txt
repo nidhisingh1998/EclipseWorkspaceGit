@@ -1,0 +1,233 @@
+================================================================================
+                    HOS QA TESTING FLOW
+              Mobile App + Portal / Website
+================================================================================
+
+Product:    HOS Mobile App + Portal / Website
+Purpose:    End-to-end manual QA flow for team reference
+Updated:    June 2026
+
+================================================================================
+QUICK REFERENCE FLOW (ASCII)
+================================================================================
+
+  [Dev Build]
+       |
+       v
+  [Invalid Login + Forgot Password]
+       |
+       v
+  [Valid Login + Onboarding + Dashboard]
+       |
+       v
+  [Side Menu UI/Functionality + Portal (parallel)]
+       |
+       v
+  [Log Report - All Event-Related Logs]
+       |
+       v
+  [DD/MF + Intermediate Logs - Background & Foreground 1 hr]
+       |
+       v
+  [ODND & PC Pop-ups (3 conditions each) + Portal Sync]
+       |
+       v
+  [Bottom Nav + Log Edits + Portal Sync]
+       |
+       v
+  [Dark Theme + Different ELD Device]
+       |
+       v
+  [Portal CSV -> FMCSA -> Compare Sequence ID / Odometer / Miles]
+
+================================================================================
+PHASE 1 — BUILD INSTALL AND NEGATIVE LOGIN
+================================================================================
+
+  Step  Action
+  ----  ----------------------------------------------------------------------
+  1.1   Install the build provided by Development
+  1.2   Try to log in with INVALID CREDENTIALS and test different scenarios
+  1.3   Check the FORGOT PASSWORD page
+
+================================================================================
+PHASE 2 — POSITIVE LOGIN, ONBOARDING, DASHBOARD, SIDE MENU (WITH PORTAL)
+================================================================================
+
+  Step  Action
+  ----  ----------------------------------------------------------------------
+  2.1   Log in with VALID CREDENTIALS
+  2.2   Validate ALL PAGES in the ONBOARDING flow
+  2.3   On DASHBOARD, check every section:
+        - Syncing
+        - Truck / trailer selection
+        - Co-driver
+        - All other dashboard sections
+  2.4   Check UI and FUNCTIONALITY of all SIDE MENU pages (see list below)
+  2.5   IN PARALLEL: Verify actions on the APP are reflected on the PORTAL
+
+  SIDE MENU COVERAGE
+  ------------------
+  Page                    Test Depth
+  ----------------------  ------------------
+  DVIR                    UI + Functionality
+  Loadsheet               UI + Functionality
+  Fuel Purchase           UI + Functionality
+  Log Report              UI + Functionality
+  Exception               UI + Functionality
+  Unidentified Trip       Only UI for manual; functionality will check on Car Testing
+  Signature               UI + Functionality
+  User Manual             UI + Functionality
+  Video Tutorial          UI + Functionality
+  Explore More Tech       UI + Functionality
+  Send Analysis Data      UI + Functionality
+  ELD Debug Report        UI + Functionality
+  Fault Code              UI + Functionality
+  Settings                UI + Functionality
+  About                   UI + Functionality
+  Login                   UI + Functionality
+  Exit                    UI + Functionality
+
+================================================================================
+PHASE 3 — EVENT-RELATED LOGS
+================================================================================
+
+  Step  Action
+  ----  ----------------------------------------------------------------------
+  3.1   Check ALL EVENT-RELATED LOGS under LOG REPORT
+
+================================================================================
+PHASE 4 — GENERATED LOGS AND INTERMEDIATE LOG SCENARIOS
+================================================================================
+
+  PATH A — After Driving -> DD/MF
+  --------------------------------
+  Step  Action                                          Expected
+  ----  ----------------------------------------------  -------------------------
+  4.1   After Driving event, generate DD/MF log         Log in Log Report
+  4.2   After MF logged -> app BACKGROUND 1 hour        Intermediate log in
+                                                          Log Report
+  4.3   After MF logged -> app FOREGROUND 1 hour        Intermediate log in
+                                                          Log Report
+
+  PATH B — After Driving -> DD Logged -> DD Cleared
+  -------------------------------------------------
+  Step  Action                                          Expected
+  ----  ----------------------------------------------  -------------------------
+  4.4   After Driving, generate DD logged & DD cleared  Logs in Log Report
+  4.5   After DD cleared -> app BACKGROUND 1 hour       Intermediate log in
+                                                          Log Report
+  4.6   After DD cleared -> app FOREGROUND 1 hour       Intermediate log in
+                                                          Log Report
+
+================================================================================
+PHASE 5 — ODND AND PC POP-UPS (WITH PORTAL SYNC)
+================================================================================
+
+  ODND POP-UP — THREE CONDITIONS
+  ------------------------------
+    1. Switch to ODND MANUALLY
+    2. CONTINUE DRIVING
+    3. AUTO switch to ODND
+
+  PC (PERSONAL CONVEYANCE) POP-UP — THREE CONDITIONS
+  --------------------------------------------------
+    1. Switch out from Personal Use MANUALLY
+    2. CONTINUE Personal Use
+    3. AUTO switch to default Driving event
+
+  >>> Throughout Phase 5: Verify all logs SYNC CORRECTLY WITH THE PORTAL <<<
+
+================================================================================
+PHASE 6 — BOTTOM NAVIGATION (WITH PORTAL AND LOG EDITS)
+================================================================================
+
+  Step  Action
+  ----  ----------------------------------------------------------------------
+  6.1   Check UI and functionality:
+        - Self-Inspection
+        - Certification
+        - Roadside Inspection
+  6.2   IN PARALLEL: Verify app actions on the PORTAL
+  6.3   From Self-Inspection, EDIT LOGS:
+        - Split log
+        - Edit duty status
+        - Add annotation
+  6.4   Confirm logs MATCH PORTAL and sync is correct
+
+================================================================================
+PHASE 7 — DARK THEME AND SECOND ELD DEVICE
+================================================================================
+
+  Step  Action
+  ----  ----------------------------------------------------------------------
+  7.1   Switch to DARK THEME
+  7.2   Repeat core flows with a DIFFERENT ELD DEVICE
+
+================================================================================
+PHASE 8 — FMCSA CSV VALIDATION
+================================================================================
+
+  Step  Action
+  ----  ----------------------------------------------------------------------
+  8.1   Generate CSV REPORT from the portal
+  8.2   UPLOAD report to FMCSA
+  8.3   COMPARE logs and validate:
+        - Sequence ID
+        - Odometer
+        - Vehicle miles
+
+================================================================================
+PORTAL SYNC CHECKPOINTS (RUN IN PARALLEL)
+================================================================================
+
+  * Phase 2 — Side menu and dashboard actions
+  * Phase 5 — ODND / PC pop-up logs
+  * Phase 6 — Bottom navigation and Self-Inspection edits
+
+================================================================================
+DETAILED FLOW — PHASE CONNECTIONS
+================================================================================
+
+  Phase 1 (Negative Login)
+       |
+       v
+  Phase 2 (Valid Login + Onboarding + Dashboard + Side Menu + Portal)
+       |
+       v
+  Phase 3 (Log Report Events)
+       |
+       +---> Phase 4 Path A (DD/MF + intermediate logs)
+       |
+       +---> Phase 4 Path B (DD logged/cleared + intermediate logs)
+       |
+       v
+  Phase 5 (ODND + PC pop-ups + Portal sync)
+       |
+       v
+  Phase 6 (Bottom nav + log edits + Portal sync)
+       |
+       v
+  Phase 7 (Dark theme + different ELD)
+       |
+       v
+  Phase 8 (CSV -> FMCSA validation)
+
+================================================================================
+GLOSSARY
+================================================================================
+
+  Term     Meaning
+  -------  -----------------------------------------------------------------
+  HOS      Hours of Service
+  ELD      Electronic Logging Device
+  DD       Duty status (Driving-related)
+  MF       Manual / form-related log (per team definition)
+  ODND     On Duty Not Driving
+  PC       Personal Conveyance
+  DVIR     Driver Vehicle Inspection Report
+  FMCSA    Federal Motor Carrier Safety Administration
+
+================================================================================
+END OF DOCUMENT — QA TEAM DISTRIBUTION
+================================================================================

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-03T00:14:14 IST" name="Default suite" finished-at="2026-06-03T00:14:14 IST" duration-ms="100">
+    <groups>
+    </groups>
+    <test started-at="2026-06-03T00:14:14 IST" name="Default test" finished-at="2026-06-03T00:14:14 IST" duration-ms="100">
+      <class name="JavaStream.Test1">
+        <test-method signature="regular()[pri:0, instance:JavaStream.Test1@689604d9]" started-at="2026-06-03T00:14:14 IST" name="regular" finished-at="2026-06-03T00:14:14 IST" duration-ms="17" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- regular -->
+        <test-method signature="streamCollect()[pri:0, instance:JavaStream.Test1@689604d9]" started-at="2026-06-03T00:14:14 IST" name="streamCollect" finished-at="2026-06-03T00:14:14 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- streamCollect -->
+        <test-method signature="streamFilter()[pri:0, instance:JavaStream.Test1@689604d9]" started-at="2026-06-03T00:14:14 IST" name="streamFilter" finished-at="2026-06-03T00:14:14 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- streamFilter -->
+        <test-method signature="streamMap()[pri:0, instance:JavaStream.Test1@689604d9]" started-at="2026-06-03T00:14:14 IST" name="streamMap" finished-at="2026-06-03T00:14:14 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- streamMap -->
+      </class> <!-- JavaStream.Test1 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

@@ -1,0 +1,154 @@
+<mxfile host="app.diagrams.net" modified="2026-06-03T00:00:00.000Z" agent="Cursor" version="22.1.0" type="device">
+  <diagram id="hos-qa-flow" name="HOS QA Testing Flow">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="2400" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="title" value="HOS QA Testing Flow — Mobile App + Portal" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=18;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="400" y="20" width="500" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Phase 1 -->
+        <mxCell id="p1-box" value="Phase 1 — Build &amp; Login (Negative)" style="swimlane;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;startSize=28;" vertex="1" parent="1">
+          <mxGeometry x="80" y="80" width="320" height="160" as="geometry"/>
+        </mxCell>
+        <mxCell id="p1-1" value="1. Install build from Development" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="p1-box">
+          <mxGeometry x="20" y="40" width="280" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="p1-2" value="2. Invalid login + different scenarios" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="p1-box">
+          <mxGeometry x="20" y="78" width="280" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="p1-3" value="3. Verify Forgot Password page" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="p1-box">
+          <mxGeometry x="20" y="116" width="280" height="30" as="geometry"/>
+        </mxCell>
+
+        <!-- Phase 2 -->
+        <mxCell id="p2-box" value="Phase 2 — Valid Login, Onboarding, Dashboard, Side Menu + Portal" style="swimlane;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;startSize=28;" vertex="1" parent="1">
+          <mxGeometry x="80" y="280" width="480" height="280" as="geometry"/>
+        </mxCell>
+        <mxCell id="p2-1" value="Login with valid credentials" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="p2-box">
+          <mxGeometry x="20" y="40" width="440" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="p2-2" value="Validate all onboarding pages" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="p2-box">
+          <mxGeometry x="20" y="76" width="440" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="p2-3" value="Dashboard: syncing, truck/trailer, co-driver, all sections" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="p2-box">
+          <mxGeometry x="20" y="112" width="440" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="p2-4" value="Side menu: DVIR, Loadsheet, Fuel Purchase, Log Report, Exception, Unidentified Trip: Only UI for manual and functionality will check on Car Testing, Signature, User Manual, Video Tutorial, Explore More Tech, Send Analysis Data, ELD Debug, Fault Code, Settings, About, Login, Exit" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="p2-box">
+          <mxGeometry x="20" y="148" width="440" height="56" as="geometry"/>
+        </mxCell>
+        <mxCell id="p2-5" value="IN PARALLEL: Verify app actions reflect on portal" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1" vertex="1" parent="p2-box">
+          <mxGeometry x="20" y="212" width="440" height="28" as="geometry"/>
+        </mxCell>
+
+        <!-- Phase 3 -->
+        <mxCell id="p3-box" value="Phase 3 — Log Report (Events)" style="swimlane;fillColor=#ffe6cc;strokeColor=#d79b00;fontStyle=1;startSize=28;" vertex="1" parent="1">
+          <mxGeometry x="80" y="600" width="480" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="p3-1" value="Check all event-related logs under Log Report" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="p3-box">
+          <mxGeometry x="20" y="36" width="440" height="28" as="geometry"/>
+        </mxCell>
+
+        <!-- Phase 4 -->
+        <mxCell id="p4-box" value="Phase 4 — Generated Logs &amp; Intermediate Logs" style="swimlane;fillColor=#ffe6cc;strokeColor=#d79b00;fontStyle=1;startSize=28;" vertex="1" parent="1">
+          <mxGeometry x="80" y="710" width="480" height="220" as="geometry"/>
+        </mxCell>
+        <mxCell id="p4-a" value="Path A: After Driving → DD/MF log → background 1hr → intermediate log? → foreground 1hr → intermediate log?" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="p4-box">
+          <mxGeometry x="20" y="40" width="440" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="p4-b" value="Path B: After Driving → DD logged → DD cleared → background 1hr → intermediate log? → foreground 1hr → intermediate log?" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="p4-box">
+          <mxGeometry x="20" y="100" width="440" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="p4-note" value="Verify each intermediate log appears in Log Report section" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontStyle=2" vertex="1" parent="p4-box">
+          <mxGeometry x="20" y="160" width="440" height="24" as="geometry"/>
+        </mxCell>
+
+        <!-- Phase 5 -->
+        <mxCell id="p5-box" value="Phase 5 — ODND &amp; PC Pop-ups + Portal Sync" style="swimlane;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;startSize=28;" vertex="1" parent="1">
+          <mxGeometry x="80" y="970" width="480" height="220" as="geometry"/>
+        </mxCell>
+        <mxCell id="p5-odnd" value="ODND (3): Manual switch | Continue Driving | Auto switch to ODND" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="p5-box">
+          <mxGeometry x="20" y="40" width="440" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="p5-pc-title" value="PC pop-up — 3 conditions" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontStyle=1" vertex="1" parent="p5-box">
+          <mxGeometry x="20" y="78" width="440" height="18" as="geometry"/>
+        </mxCell>
+        <mxCell id="p5-pc" value="1. Manual switch out of Personal Use&#xa;2. Continue Personal Use&#xa;3. Auto switch to default Driving event" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="p5-box">
+          <mxGeometry x="20" y="98" width="440" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="p5-sync" value="Verify all logs sync correctly with portal" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1" vertex="1" parent="p5-box">
+          <mxGeometry x="20" y="158" width="440" height="28" as="geometry"/>
+        </mxCell>
+
+        <!-- Phase 6 -->
+        <mxCell id="p6-box" value="Phase 6 — Bottom Navigation + Log Edits + Portal" style="swimlane;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;startSize=28;" vertex="1" parent="1">
+          <mxGeometry x="80" y="1210" width="480" height="160" as="geometry"/>
+        </mxCell>
+        <mxCell id="p6-1" value="Self-Inspection, Certification, Roadside Inspection — UI &amp; functionality" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="p6-box">
+          <mxGeometry x="20" y="40" width="440" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="p6-2" value="Edit logs: Split log, Edit duty status, Annotation" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="p6-box">
+          <mxGeometry x="20" y="84" width="440" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="p6-3" value="IN PARALLEL: Verify logs match portal" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1" vertex="1" parent="p6-box">
+          <mxGeometry x="20" y="120" width="440" height="28" as="geometry"/>
+        </mxCell>
+
+        <!-- Phase 7 -->
+        <mxCell id="p7-box" value="Phase 7 — Dark Theme &amp; Second ELD Device" style="swimlane;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;startSize=28;" vertex="1" parent="1">
+          <mxGeometry x="80" y="1410" width="480" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="p7-1" value="Switch to dark theme → Repeat core flows with different ELD device" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="p7-box">
+          <mxGeometry x="20" y="40" width="440" height="36" as="geometry"/>
+        </mxCell>
+
+        <!-- Phase 8 -->
+        <mxCell id="p8-box" value="Phase 8 — FMCSA CSV Validation" style="swimlane;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;startSize=28;" vertex="1" parent="1">
+          <mxGeometry x="80" y="1540" width="480" height="130" as="geometry"/>
+        </mxCell>
+        <mxCell id="p8-1" value="1. Generate CSV from portal → 2. Upload to FMCSA → 3. Compare logs: sequence ID, odometer, vehicle miles" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="p8-box">
+          <mxGeometry x="20" y="40" width="440" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- Arrows between phases -->
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;" edge="1" parent="1" source="p1-box" target="p2-box">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;" edge="1" parent="1" source="p2-box" target="p3-box">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;" edge="1" parent="1" source="p3-box" target="p4-box">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;" edge="1" parent="1" source="p4-box" target="p5-box">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;" edge="1" parent="1" source="p5-box" target="p6-box">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;" edge="1" parent="1" source="p6-box" target="p7-box">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;" edge="1" parent="1" source="p7-box" target="p8-box">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Legend -->
+        <mxCell id="legend" value="Legend" style="swimlane;fontStyle=1;startSize=24;fillColor=#f5f5f5;" vertex="1" parent="1">
+          <mxGeometry x="620" y="80" width="280" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg1" value="Yellow = Portal sync checkpoint" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="legend">
+          <mxGeometry x="15" y="35" width="250" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg2" value="Blue = Login &amp; navigation" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="legend">
+          <mxGeometry x="15" y="65" width="250" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg3" value="Orange = Logs | Purple = Pop-ups | Green = Bottom nav" style="text;html=1;strokeColor=none;fillColor=none;align=left;" vertex="1" parent="legend">
+          <mxGeometry x="15" y="95" width="250" height="20" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+<listeners>
+<listener class-name="Listeners.ISuiteListenerClass"/>
+</listeners>
+<suite-files>
+<suite-file path ="ISuiteListenersExample1.xml"/>
+<suite-file path ="ISuiteListenersExample2.xml"/>
+</suite-files>
+</suite>
+

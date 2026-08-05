@@ -1,0 +1,10 @@
+<suite name="Suite">
+<listeners>
+<listener class-name="Listeners.IReporterClass"/>
+</listeners>
+<test name="Test">
+<classes>
+<class name="Listeners.IReporterExample"/>
+</classes>
+</test>
+</suite>
